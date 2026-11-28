@@ -189,16 +189,17 @@ Esto permite comprobar que el cálculo agregado realizado con MapReduce coincide
 
 ## Fase 5. Limpieza y transformación con PySpark
 
-Se implementó un proceso de limpieza utilizando PySpark para transformar los datos originales almacenados en HDFS.
-
 ### Transformaciones realizadas
-
-- Eliminación de duplicados mediante el campo `id_registro`.
-- Conversión de `fecha_hecho` al tipo fecha.
-- Conversión de `cantidad` al tipo numérico entero.
+- Eliminación de duplicados mediante el campo id_registro.
+- Conversión de fecha_hecho al tipo fecha.
+- Conversión de cantidad al tipo numérico entero.
 - Eliminación de espacios innecesarios en departamento y municipio.
 - Validación de identificadores, fechas, departamentos y cantidades.
-- Creación del campo `anio_hecho` para particionar los datos.
+- Creación del campo anio_hecho para particionar los datos.
+
+### Decisiones de limpieza y transformación
+[Aquí va el texto que estamos preparando sobre cómo se trataron los datos nulos,
+los formatos inválidos y por qué se eligió particionar por año.]
 
 ### Reporte de calidad
 

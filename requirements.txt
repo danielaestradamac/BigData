@@ -1,0 +1,8 @@
+
+requests
+kafka-python
+pyspark
+pandas
+pyarrow
+streamlit
+plotly
