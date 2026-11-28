@@ -1,0 +1,19 @@
+{
+    "registros_originales": 346287,
+    "registros_curados": 346287,
+    "registros_descartados": 0,
+    "ids_nulos": 0,
+    "duplicados": 0,
+    "cantidades_invalidas": 0,
+    "fechas_invalidas": 0,
+    "departamentos_nulos": 0,
+    "validaciones": {
+        "hay_registros": true,
+        "sin_ids_nulos": true,
+        "sin_duplicados": true,
+        "cantidades_positivas": true,
+        "sin_fechas_nulas": true,
+        "sin_departamentos_nulos": true
+    },
+    "resultado": "APROBADO"
+}

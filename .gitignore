@@ -1,0 +1,29 @@
+
+# Checkpoints y estado de Spark
+spark/checkpoint_streaming/
+
+# Archivos temporales
+__pycache__/
+*.pyc
+*.log
+*.tmp
+
+# Entornos virtuales
+.venv/
+venv/
+
+# Datos originales pesados
+data/raw/
+
+# Datos curados Parquet
+data/curada/
+
+# Archivos temporales de errores
+historial_errores/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Configuración local de Visual Studio Code
+.vscode/
